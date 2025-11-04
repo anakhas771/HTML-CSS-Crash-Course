@@ -1,0 +1,37 @@
+.container{
+margin-top: 60px;
+width: 700px;
+height: 450px;
+background-color: white;
+}
+body{
+    background-color: rgb(212, 213, 214);
+}
+img{
+    height: 230px;
+    width: 250px;
+    float: right;
+    margin-top: 80px;
+    margin-right: 50px;
+}
+.container-fluid{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.navbar{
+    height: 50px;
+}
+a{
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+}
+a:active{
+    text-decoration: underline;
+}
+p{
+    font-size: xx-large;
+    font-weight: bold;
+    margin-top: 80px;
+    margin-left: 50px;
+}

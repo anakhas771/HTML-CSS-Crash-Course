@@ -1,0 +1,59 @@
+
+table{
+    border-collapse: collapse;
+    width: 50%;  
+}
+td,th{
+    border:  solid rgb(4, 16, 4);
+   padding: 16px;
+}
+button{
+    color: red;
+    background-color: rgb(127, 191, 127);
+}
+#box{
+    background-color: rgb(13, 44, 220);
+    color: white;
+}
+.heading{
+    color: red;
+}
+
+a:link{
+    color: rgb(20, 80, 231);
+    text-decoration: none;
+    background-color: transparent;
+}
+a:hover{
+    text-decoration: underline;
+    color: yellow;
+    background-color: transparent;
+}
+a:active{
+    color: green;
+    background-color: transparent;
+    text-decoration: none;
+}
+a:visited{
+    color: rgb(103, 146, 234);
+    text-decoration: none;
+    background-color: transparent;
+}
+
+li,a{
+    display: inline;
+    margin-right: 150px;
+    text-align: center;
+}
+#hi1{
+   
+    background-color: rgb(222, 250, 59);
+     font-family: fantasy;
+}
+#overflow_visible{
+    background-color: tomato;
+    width: 200px;
+    height: 50px;
+    color: rgb(19, 12, 12);
+    overflow: auto;
+}

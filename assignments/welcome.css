@@ -1,0 +1,13 @@
+body{
+    background-image: url(https://img.freepik.com/free-photo/grunge-black-concrete-textured-background_53876-124541.jpg);
+    background-size: cover;
+}
+.container{
+    background-color: black;
+    color: white;
+   width: 700px;
+   height: 600px;
+   padding: 20px;
+   margin-top: 20px;
+   line-height: 30px;
+}

@@ -1,0 +1,15 @@
+.container{
+    background-color: grey;
+    width: 20px;
+    height: 650px;
+    margin: 20px;
+    border: 2px solid tomato;
+}
+h3{
+   text-align: center;
+   padding-top: 10px;
+
+}
+form{
+    margin: 20px;
+}
