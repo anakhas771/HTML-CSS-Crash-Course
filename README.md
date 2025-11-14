@@ -1,34 +1,47 @@
-# HTML-CSS
-📘 HTML & CSS Notes & Practice
 
-A structured collection of notes, code snippets, and hands-on practice exercises designed to build a solid foundation in HTML and CSS.
-This repository includes:
+# 📘 HTML & CSS Notes & Practice
+
+A well-structured collection of notes, examples, and hands-on exercises designed to help you build a strong foundation in HTML and CSS.
+
+## This repository includes:
 
 ✅ Beginner to intermediate concepts explained in simple language
-✅ Practical examples and mini-projects for each topic
-✅ Well-organized folders for clean learning and reference
+
+✅ Clean, organized folders for easy navigation
+
+✅ Practical examples and mini-projects for every topic
+
 ✅ Covers semantic HTML, forms, layouts, Flexbox, Grid, responsive design, animations, and more
-✅ Ideal for revision, interview prep, or classroom learning
 
-🔗 Purpose
+✅ Great for revision, interview prep, and classroom learning
 
-To help learners understand web fundamentals through real code, not just theory.
-Great for students, self-taught developers, or anyone starting frontend development.
+# 🎯 Purpose
 
-🛠 How to Use
+To help learners understand core web development concepts through real code, not just theory.
+Perfect for students, beginners, and self-taught developers starting their frontend journey.
 
-Browse notes topic-wise
+# 📂 How to Use This Repository
 
-Try the exercises in the practice/ folder
+Explore concepts topic-wise in the notes folder
+
+Practice with exercises inside the practice/ directory
 
 Clone or fork the repo to try them locally
 
-Use as personal reference while learning or revising
+Use it as a quick reference guide while learning or revising
 
-🚀 Future Additions
+# 🚀 Future Additions
 
-CSS projects (landing pages, layouts, UI components)
+More CSS projects (landing pages, layouts, UI components)
 
-HTML + CSS challenges
+HTML + CSS practice challenges
 
-Notes for advanced topics (variables, BEM, Sass, Tailwind intro)
+Notes on advanced topics
+
+CSS variables
+
+BEM naming methodology
+
+Sass basics
+
+Tailwind CSS introduction
